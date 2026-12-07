@@ -1,0 +1,240 @@
+STEG|prompts_tysta|START
+STEG|prompts_tysta|OK
+STEG|sokvag|START
+STEG|sokvag|OK
+STEG|projekt_finns_inte|START
+STEG|projekt_finns_inte|OK
+STEG|projekt_skapa|START
+STEG|projekt_skapa|OK
+STEG|enhet_valj|START
+ENHET|CODESYS Control Win V3 x64|4096|0000 0004|3.5.22.50
+STEG|enhet_valj|OK
+STEG|enhet_lagg_till|START
+STEG|enhet_lagg_till|OK
+STEG|hitta_applikation|START
+APPLIKATION|Application
+STEG|hitta_applikation|OK
+STEG|bibliotek_manager|START
+STEG|bibliotek_manager|OK
+STEG|bibliotek_lista|START
+BIBLIOTEK_FINNS|#IoStandard|#3SLicense|#CAA Device Diagnosis|#BreakpointLogging
+STEG|bibliotek_lista|OK
+STEG|bibliotek_Standard|START
+BIBLIOTEK_TILLAGT|platshallare|Standard|Standard, 3.5.22.0 (System)|None
+STEG|bibliotek_Standard|OK
+STEG|bibliotek_egenskaper|START
+BIBLIOTEK_REF|#IoStandard|platshallare=True|ns=IoStandard|qualified_only=False
+BIBLIOTEK_REF|#3SLicense|platshallare=True|ns=_3S_LICENSE|qualified_only=False
+BIBLIOTEK_REF|#CAA Device Diagnosis|platshallare=True|ns=DED|qualified_only=True
+BIBLIOTEK_REF|#BreakpointLogging|platshallare=True|ns=BPLog|qualified_only=False
+BIBLIOTEK_REF|#Standard|platshallare=True|ns=Standard|qualified_only=False
+STEG|bibliotek_egenskaper|OK
+STEG|objekt_E_PackMLState|START
+OBJEKT|SKAPAT|enum|E_PackMLState
+STEG|objekt_E_PackMLState|OK
+STEG|objekt_E_Speed|START
+OBJEKT|SKAPAT|enum|E_Speed
+STEG|objekt_E_Speed|OK
+STEG|objekt_E_WsSubState|START
+OBJEKT|SKAPAT|enum|E_WsSubState
+STEG|objekt_E_WsSubState|OK
+STEG|objekt_ST_MachineIn|START
+OBJEKT|SKAPAT|struct|ST_MachineIn
+STEG|objekt_ST_MachineIn|OK
+STEG|objekt_ST_MachineOut|START
+OBJEKT|SKAPAT|struct|ST_MachineOut
+STEG|objekt_ST_MachineOut|OK
+STEG|objekt_GVL_DONT_READ|START
+OBJEKT|SKAPAT|gvl|GVL_DONT_READ
+STEG|objekt_GVL_DONT_READ|OK
+STEG|objekt_GVL_Inputs|START
+OBJEKT|SKAPAT|gvl|GVL_Inputs
+STEG|objekt_GVL_Inputs|OK
+STEG|objekt_GVL_Line|START
+OBJEKT|SKAPAT|gvl|GVL_Line
+STEG|objekt_GVL_Line|OK
+STEG|objekt_GVL_Log|START
+OBJEKT|SKAPAT|gvl|GVL_Log
+STEG|objekt_GVL_Log|OK
+STEG|objekt_GVL_Outputs|START
+OBJEKT|SKAPAT|gvl|GVL_Outputs
+STEG|objekt_GVL_Outputs|OK
+STEG|objekt_GVL_Plant|START
+OBJEKT|SKAPAT|gvl|GVL_Plant
+STEG|objekt_GVL_Plant|OK
+STEG|objekt_GVL_PlantParam|START
+OBJEKT|SKAPAT|gvl|GVL_PlantParam
+STEG|objekt_GVL_PlantParam|OK
+STEG|objekt_GVL_Run|START
+OBJEKT|SKAPAT|gvl|GVL_Run
+STEG|objekt_GVL_Run|OK
+STEG|objekt_F_MachineKey|START
+OBJEKT|SKAPAT|function|F_MachineKey
+STEG|objekt_F_MachineKey|OK
+STEG|objekt_F_SpeedFactor|START
+OBJEKT|SKAPAT|function|F_SpeedFactor
+STEG|objekt_F_SpeedFactor|OK
+STEG|objekt_F_SpeedName|START
+OBJEKT|SKAPAT|function|F_SpeedName
+STEG|objekt_F_SpeedName|OK
+STEG|objekt_F_StateName|START
+OBJEKT|SKAPAT|function|F_StateName
+STEG|objekt_F_StateName|OK
+STEG|objekt_F_SubName|START
+OBJEKT|SKAPAT|function|F_SubName
+STEG|objekt_F_SubName|OK
+STEG|objekt_FB_Machine|START
+OBJEKT|SKAPAT|function_block|FB_Machine
+STEG|objekt_FB_Machine|OK
+STEG|objekt_PLC_PRG|START
+OBJEKT|SKAPAT|program|PLC_PRG
+STEG|objekt_PLC_PRG|OK
+STEG|objekt_PRG_Control|START
+OBJEKT|SKAPAT|program|PRG_Control
+STEG|objekt_PRG_Control|OK
+STEG|objekt_PRG_Log|START
+OBJEKT|SKAPAT|program|PRG_Log
+STEG|objekt_PRG_Log|OK
+STEG|objekt_PRG_PlantInit|START
+OBJEKT|SKAPAT|program|PRG_PlantInit
+STEG|objekt_PRG_PlantInit|OK
+STEG|objekt_PRG_PlantSense|START
+OBJEKT|SKAPAT|program|PRG_PlantSense
+STEG|objekt_PRG_PlantSense|OK
+STEG|objekt_PRG_PlantStep|START
+OBJEKT|SKAPAT|program|PRG_PlantStep
+STEG|objekt_PRG_PlantStep|OK
+STEG|task|START
+TASK|MainTask|cyklisk|1000 ms|PLC_PRG
+STEG|task|OK
+STEG|spara|START
+PROJEKT|SPARAT|C:\Users\USER\Documents\CODESYS\Feljagarlinjen.project
+STEG|spara|OK
+STEG|bygg|START
+STEG|bygg|OK
+STEG|bygg_meddelanden|START
+MEDDELANDE|Offline Help|Information|No Offline Help installed
+MEDDELANDE|Script Messages|Text|LOGGFIL|C:\Users\USER\Documents\Feljagarlinjen\plc\bevis\bygglogg_steg2_20261207_134637.txt
+MEDDELANDE|Script Messages|Text|STEG|prompts_tysta|START
+MEDDELANDE|Script Messages|Text|STEG|prompts_tysta|OK
+MEDDELANDE|Script Messages|Text|STEG|sokvag|START
+MEDDELANDE|Script Messages|Text|STEG|sokvag|OK
+MEDDELANDE|Script Messages|Text|STEG|projekt_finns_inte|START
+MEDDELANDE|Script Messages|Text|STEG|projekt_finns_inte|OK
+MEDDELANDE|Script Messages|Text|STEG|projekt_skapa|START
+MEDDELANDE|Script Messages|Text|STEG|projekt_skapa|OK
+MEDDELANDE|Script Messages|Text|STEG|enhet_valj|START
+MEDDELANDE|Script Messages|Text|ENHET|CODESYS Control Win V3 x64|4096|0000 0004|3.5.22.50
+MEDDELANDE|Script Messages|Text|STEG|enhet_valj|OK
+MEDDELANDE|Script Messages|Text|STEG|enhet_lagg_till|START
+MEDDELANDE|Script Messages|Text|STEG|enhet_lagg_till|OK
+MEDDELANDE|Script Messages|Text|STEG|hitta_applikation|START
+MEDDELANDE|Script Messages|Text|APPLIKATION|Application
+MEDDELANDE|Script Messages|Text|STEG|hitta_applikation|OK
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_manager|START
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_manager|OK
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_lista|START
+MEDDELANDE|Script Messages|Text|BIBLIOTEK_FINNS|#IoStandard|#3SLicense|#CAA Device Diagnosis|#BreakpointLogging
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_lista|OK
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_Standard|START
+MEDDELANDE|Script Messages|Text|BIBLIOTEK_TILLAGT|platshallare|Standard|Standard, 3.5.22.0 (System)|None
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_Standard|OK
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_egenskaper|START
+MEDDELANDE|Script Messages|Text|BIBLIOTEK_REF|#IoStandard|platshallare=True|ns=IoStandard|qualified_only=False
+MEDDELANDE|Script Messages|Text|BIBLIOTEK_REF|#3SLicense|platshallare=True|ns=_3S_LICENSE|qualified_only=False
+MEDDELANDE|Script Messages|Text|BIBLIOTEK_REF|#CAA Device Diagnosis|platshallare=True|ns=DED|qualified_only=True
+MEDDELANDE|Script Messages|Text|BIBLIOTEK_REF|#BreakpointLogging|platshallare=True|ns=BPLog|qualified_only=False
+MEDDELANDE|Script Messages|Text|BIBLIOTEK_REF|#Standard|platshallare=True|ns=Standard|qualified_only=False
+MEDDELANDE|Script Messages|Text|STEG|bibliotek_egenskaper|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_E_PackMLState|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|enum|E_PackMLState
+MEDDELANDE|Script Messages|Text|STEG|objekt_E_PackMLState|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_E_Speed|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|enum|E_Speed
+MEDDELANDE|Script Messages|Text|STEG|objekt_E_Speed|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_E_WsSubState|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|enum|E_WsSubState
+MEDDELANDE|Script Messages|Text|STEG|objekt_E_WsSubState|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_ST_MachineIn|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|struct|ST_MachineIn
+MEDDELANDE|Script Messages|Text|STEG|objekt_ST_MachineIn|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_ST_MachineOut|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|struct|ST_MachineOut
+MEDDELANDE|Script Messages|Text|STEG|objekt_ST_MachineOut|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_DONT_READ|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_DONT_READ
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_DONT_READ|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Inputs|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_Inputs
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Inputs|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Line|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_Line
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Line|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Log|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_Log
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Log|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Outputs|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_Outputs
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Outputs|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Plant|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_Plant
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Plant|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_PlantParam|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_PlantParam
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_PlantParam|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Run|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|gvl|GVL_Run
+MEDDELANDE|Script Messages|Text|STEG|objekt_GVL_Run|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_MachineKey|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|function|F_MachineKey
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_MachineKey|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_SpeedFactor|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|function|F_SpeedFactor
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_SpeedFactor|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_SpeedName|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|function|F_SpeedName
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_SpeedName|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_StateName|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|function|F_StateName
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_StateName|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_SubName|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|function|F_SubName
+MEDDELANDE|Script Messages|Text|STEG|objekt_F_SubName|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_FB_Machine|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|function_block|FB_Machine
+MEDDELANDE|Script Messages|Text|STEG|objekt_FB_Machine|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_PLC_PRG|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|program|PLC_PRG
+MEDDELANDE|Script Messages|Text|STEG|objekt_PLC_PRG|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_Control|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|program|PRG_Control
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_Control|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_Log|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|program|PRG_Log
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_Log|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_PlantInit|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|program|PRG_PlantInit
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_PlantInit|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_PlantSense|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|program|PRG_PlantSense
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_PlantSense|OK
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_PlantStep|START
+MEDDELANDE|Script Messages|Text|OBJEKT|SKAPAT|program|PRG_PlantStep
+MEDDELANDE|Script Messages|Text|STEG|objekt_PRG_PlantStep|OK
+MEDDELANDE|Script Messages|Text|STEG|task|START
+MEDDELANDE|Script Messages|Text|TASK|MainTask|cyklisk|1000 ms|PLC_PRG
+MEDDELANDE|Script Messages|Text|STEG|task|OK
+MEDDELANDE|Script Messages|Text|STEG|spara|START
+MEDDELANDE|Script Messages|Text|PROJEKT|SPARAT|C:\Users\USER\Documents\CODESYS\Feljagarlinjen.project
+MEDDELANDE|Script Messages|Text|STEG|spara|OK
+MEDDELANDE|Script Messages|Text|STEG|bygg|START
+MEDDELANDE|Script Messages|Text|STEG|bygg|OK
+MEDDELANDE|Script Messages|Text|STEG|bygg_meddelanden|START
+MEDDELANDE|Script Messages|Text|MEDDELANDE|Offline Help|Information|No Offline Help installed
+MEDDELANDE|Build|Text|------ Build started: Application: Device.Application -------
+MEDDELANDE|Build|Text|Typify code...
+MEDDELANDE|Build|Text|Compile complete -- 0 errors, 0 warnings
+MEDDELANDE|Additional code checks|Text|Additional code checks ...
+MEDDELANDE|Additional code checks|Text|Additional code checks complete -- 0 errors
+STEG|bygg_meddelanden|OK
+RESULTAT|BYGGE_OK|fel=0
